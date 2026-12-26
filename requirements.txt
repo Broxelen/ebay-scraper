@@ -1,0 +1,5 @@
+customtkinter
+playwright
+playwright-stealth>=2.0
+pandas
+openpyxl
