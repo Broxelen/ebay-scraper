@@ -18,7 +18,7 @@ A lightweight desktop application written in Python that scrapes product titles 
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/Broxelen/ebay-scraper.git
 cd REPOSITORY
 python -m venv venv
 venv\Scripts\activate
